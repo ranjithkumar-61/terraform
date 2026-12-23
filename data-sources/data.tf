@@ -18,7 +18,7 @@ data "aws_ami" "devops" {
   }
 }
 
-
+#aws ec2-instance data source to fetch the instance information using instance id
 data "aws_instance" "terraform_instance" {
     instance_id = "i-06e194236cd2dd202"
 }
