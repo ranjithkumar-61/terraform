@@ -5,7 +5,7 @@ resource "aws_instance" "example" {
 
 
   tags = {
-    Name = "terraform-state-demo"
+    Name = "terraform-sample"
     Project = "roboshop"
   }
 }
